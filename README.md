@@ -37,15 +37,3 @@ The app has no Apple or Microsoft certificate, so your computer may warn you the
 
 Palm Ledger helps you prepare your figures. It is not tax advice. It does not work out personal reliefs, the tax payable, other income or the balance sheet items of Form B. Compare the figures with your form, and ask a tax agent when you are not sure.
 
-## Build from the source code
-
-You need the .NET 10 SDK.
-
-```bash
-dotnet test tests/PalmLedger.Tests
-dotnet run --project src/PalmLedger.App -- practice.db
-```
-
-Without a file name, the app opens your real records. To build the Mac and Windows packages, run `./packaging/package.sh` on a Mac.
-
-Never commit records, backups or receipts.
